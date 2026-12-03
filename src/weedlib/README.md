@@ -12,3 +12,4 @@
 - `qt.py` loads the Qt geometry types from enaml, PyQt, or PySide.
 - `ready.py` runs the figure check and collects a correction arrow for each kind that has a target.
 - `svg_paths.py` converts between an SVG path `d` and a painter path.
+- `waste_width.py` reports the width of waste at a place.

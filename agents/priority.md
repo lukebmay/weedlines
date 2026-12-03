@@ -15,7 +15,6 @@ A waiting plan stays under its rank. The notes say why. Skip it.
 
 | Plan | Notes |
 | --- | --- |
-| [waste-width](plans/waste-width/plan.md) | Arc conversion is in. Waste width still counts an interior edge as a boundary. |
 | [handbook-xdg](plans/handbook-xdg/plan.md) | The resolver is in. The runtime sentence still waits on the human. Skip it until that answer. |
 
 ## 4 high
