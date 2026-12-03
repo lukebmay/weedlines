@@ -43,6 +43,17 @@ from anchor P0 to anchor P3. The derivative at t = 0 is
 speed is three times the length of that line. Curvature also
 uses the second derivative.
 
+A Bézier stays a Bézier under an affine map. An offset, an
+inscribed circle, and curvature do not. A non-uniform scale of
+the path is not a scale of those measures.
+
+A generic cubic has no offset that is itself a Bézier. The
+implicit equation of its untrimmed two-sided offset has degree
+10. The library approximates an offset of a cubic by flattening
+the curve and offsetting the polyline. It does not emit that
+algebraic curve. [`algorithms.md`](./algorithms.md) names which
+cuts are parallel stretches of the subject.
+
 One cubic can change the sign of its curvature twice. It can
 cusp, where the derivative vanishes, or loop. The point at
 t = 1/2 is not the farthest point from the chord. The arc length

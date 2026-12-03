@@ -17,6 +17,12 @@ only as
 [Changing the guide](plans/README.md#changing-the-guide)
 says, before or with the plan.
 
+## Elliptical arc
+
+An elliptical arc in a path the host converts reaches the
+library as cubic Béziers that follow the arc. The endpoints
+stay. The curve is not the straight chord.
+
 ## Required minimum
 
 - (Fill in the user-visible gestures that must still hold after any change.)

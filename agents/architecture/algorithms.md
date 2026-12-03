@@ -185,10 +185,31 @@ joins two figures is not a ring. One opening turns
 the ring into a corridor. The library may cut that
 opening. The opening is not a second class.
 
+Not yet implemented.
+[Waste width](../plans/waste-width/plan.md) is the plan.
+
+The library measures the width of waste at a place as
+twice the distance from that place to the nearest
+boundary of the waste. That diameter is the largest
+circle centered at that place that fits in the waste.
+The widest place in a waste region lies on the medial
+axis, the locus of centers of maximal inscribed
+circles. The radius function on that axis is this
+distance at a place on the axis. The library computes
+the distance from the medial axis of the waste. It
+does not substitute the radius of a different place.
+It does not emit the axis. The person sees no new cut
+and no new control. A straight skeleton is not this
+distance. Its depth is a miter length.
+
+Deprecated until that plan ships.
+
 The width of waste at a place is the diameter of the
-largest circle that fits in the waste there. A sheet
-is waste where that circle is wider than the sheet
-threshold. The threshold is adjustable and starts at
+largest circle that fits in the waste there. The
+library does not compute that diameter.
+
+A sheet is waste where that circle is wider than the
+sheet threshold. The threshold is adjustable and starts at
 8 inches. It is that diameter. It is not a radius.
 That inch is the kind of length
 [`boundary.md`](./boundary.md) already describes. A
@@ -229,6 +250,7 @@ that interior is a sheet.
 The smoothness threshold is a person-set option on a
 coast. This part does not name its formula. It is not
 an editor node type and not a turn at one anchor.
+Continuity of a join is not that formula.
 [`paths.md`](./paths.md) is that type. A coast may be
 a corridor coast inside that threshold. It need not
 be one arc. A small 90-degree zigzag can sit inside

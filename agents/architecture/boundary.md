@@ -10,8 +10,15 @@ A solver does not read SVG text, and it does not pick a Qt binding.
 
 `weedlib.svg_paths` converts an SVG `d` and a `QPainterPath`.
 `weed_path_to_open_d_list` is the open-cut list the extension
-writes. `A` and `a` arcs become a line to the endpoint. A host
-that needs a true arc converts it before this step.
+writes. The smooth shorthands `S`, `s`, `T`, and `t` are stored
+as ordinary Béziers. Where the previous segment has a control
+to reflect, that reflection is the first control. Otherwise
+the shorthand is not smooth. The library converts each
+elliptical arc in that `d` into cubic Béziers that follow the
+arc. The endpoints stay. A straight line between those
+endpoints is not the conversion. After conversion the path
+has no arc atom. A quadratic stays a Bézier with one control
+point.
 
 `weedlib.qt` loads one binding, in this order: `enaml.qt`,
 PyQt5, PySide2, PyQt6, PySide6. Coordinates stay in the caller's
