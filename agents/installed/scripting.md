@@ -126,14 +126,17 @@ state on each run, the same way it resolves config.
 Do not create an install record only to hold those
 paths.
 
-Records that differ per machine go in
-`$<APP>_*_HOME/hosts/<hostname>/` for the homes that
-have them. `<hostname>` is the kernel hostname. Records
-reused on every host go directly in `$<APP>_*_HOME`.
-Pick one. Do not read both. Runtime has no `hosts/`
-directory, because `XDG_RUNTIME_DIR` is already local
-to the machine. Logs stay in the state home. There is
-no separate log variable. XDG has no log home.
+An app does not namespace a home by hostname. Config,
+data, state, cache, and runtime files sit directly in
+the home the resolver returned. The app does not append
+`hosts/<hostname>`. It does not read a host name to
+choose a subdirectory. A person who has a different
+directory per machine sets `<APP>_CONFIG_HOME` (or the
+data, state, cache, or runtime variable) to that
+directory. Shellrc is the program that does that for
+Luke's machines. The app does not. Logs stay in the
+state home. There is no separate log variable. XDG has
+no log home.
 
 A system install does not write `$HOME`. Config uses
 `XDG_CONFIG_DIRS` (default `/etc/xdg`). Data uses `XDG_DATA_DIRS`
@@ -204,11 +207,11 @@ not accept `<app> install` until a later `./install --dev`.
 
 A dev install is `./install --dev` from a git checkout, and
 later `<app> install --dev`. `./install --dev` records that
-checkout. The dev checkout path stays under
-`$<APP>_STATE_HOME/hosts/<hostname>/`, using the state
-home from the record. A dev install from a local checkout
-copies that checkout, as it sits, including uncommitted
-files, into the data home. That copy is what runs.
+checkout. The dev checkout path stays in the state home
+from the record. No hostname directory. A dev install
+from a local checkout copies that checkout, as it sits,
+including uncommitted files, into the data home. That
+copy is what runs.
 Do not fetch. Then install the tools the project names in
 its guide. An empty tool list still leaves a dev install.
 Editing the checkout does not change the running command

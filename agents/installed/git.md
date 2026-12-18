@@ -60,7 +60,19 @@ If on a side branch: re-merge default regularly; refactor may defer product merg
 
 ## Commit and push
 
-Commit when a task is complete. The reviewer commits if they approve. If they approve only with changes, the developer makes those changes and then commits. If no one is reviewing, the developer commits when the task is complete. Only one of them commits that task. Do not push until the work is functional and usable. That wait is not a full acceptance run. Branches are not required.
+A reviewed slice is committed by the orchestrator, after the
+reviewer reports no defect and the named checks passed. The
+reviewer does not commit that slice. When no one is reviewing,
+the developer commits when the task is complete. Only one of
+them commits it. Do not push until the work is functional and
+usable. That wait is not a full acceptance run. Branches are
+not required.
+
+## Checkouts on more than one machine (FIRM)
+
+A repository checked out on more than one machine has one working tree for a change. Edit on the machine that runs that change's tests. Repeat the test cycle there. Leave a failing tree uncommitted.
+
+Do not copy uncommitted files into another checkout of the same repository. When the change works, commit and push from the machine that ran the tests. Then pull on each other checkout that needs the result. The machine running the agent is one of those checkouts when the edit happened on a different host.
 
 ## Merge side branch → default (when used)
 

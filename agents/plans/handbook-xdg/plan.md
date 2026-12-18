@@ -6,13 +6,15 @@
 
 Weedlines keeps a cache and logs. It has no install
 record. Those homes follow the XDG directory rule in
-scripting 2.10.0, catalog 0.9.19, which replaces
-0.9.15. A set app variable is that home, with no
-`/weedlines` suffix. Otherwise a set XDG variable
+the installed scripting file. Catalog 0.9.19
+replaces 0.9.15. A set app variable is that home,
+with no `/weedlines` suffix. Otherwise a set XDG variable
 plus `/weedlines`, otherwise the spec default plus
 `/weedlines`. Unset XDG variables are the normal
 case. Do not test for an XDG system. Do not use
-`~/.weedlines`. Cache is live. Logs stay in the
+`~/.weedlines`. Do not append `hosts/<hostname>`.
+Do not read a host name to choose a subdirectory.
+Cache is live. Logs stay in the
 state home. There is no log variable. With no
 install record, state is resolved on each run. Do
 not create an install record only to hold that
