@@ -153,7 +153,7 @@ A chat answer is the permission when there is no plan. Write that rule into the 
 
 The reason on an accepted rule is one or two sentences. It is not a bug diary and not a list of what was rejected.
 
-Human-owned files are the product README, `project.md`, `acceptance.md`, `architecture.md`, and the files under `architecture/`. The product rows of `glossary.md` follow this section when they state a product fact.
+Human-owned files are the product README, `project.md`, `acceptance.md`, and the files under `architecture/`. How the parts fit is `architecture/facts.md`. The product rows of `glossary.md` follow this section when they state a product fact.
 
 Prefer a clear sentence to a short one. The next agent must be able to tell what is accepted, what is still shipping, and what has shipped, without guessing from a label.
 

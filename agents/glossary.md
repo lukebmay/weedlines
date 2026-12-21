@@ -27,8 +27,8 @@ the law for the target words.
 | **active conflict** | Two living rules disagree. Track it under **Active** in `conflicts.md`. Do not implement either side until the human picks. |
 | **one home per fact** | A rule lives in exactly one file. Other files link; they do not restate. |
 | **catalog** | Portable guideline fragments under `agents/installed/`, refreshed by `agent-handbook`. Who owns a handbook file is [`handbook.md`](handbook.md). |
-| **extension** | Project file at `agents/<same-path-as-installed>` (or `*.extend.md`) that amends a catalog file. |
-| **override** | Project file `agents/<stem>.override.md` that replaces an installed catalog file for that id. Rare. |
+| **extension** | The link is front matter `extends:` with one path. There is no `extensions/` directory. |
+| **override** | There is no `overrides/` directory. A user file does not replace an installed file. |
 | **human-owned** | A file the agent-handbook has delegated to a human. The files and when they may change are [Changing the guide](plans/README.md#changing-the-guide). |
 | **agent-owned** | File agents update as ordinary work (`glossary.md`, `priority.md`, `conflicts.md`, `conflicts-resolved.md` append-only, the note on the task). |
 | **explicit** | Permission word in the **current** user message for `ssh`, `scp`, `sftp`, a remote login, root, or using another program as a back door onto a machine. Not required for `git push`, `git fetch`, or `git pull` the user asked for. See catalog `security.md`. |
@@ -69,7 +69,7 @@ the law for the target words.
 
 | Word | Meaning |
 | --- | --- |
-| **architecture** | `agents/architecture.md` is the index and how the parts fit. Each part lives under `agents/architecture/` when that directory exists. Until then, `architecture.md` is the whole guide. The guide of what has worked and what has failed. Not a snapshot, not a history, and not a bug diary. It is not a ban on a better design. When an agent may write a sentence here is [Changing the guide](plans/README.md#changing-the-guide). A plan that replaces a rule writes both blocks when the plan is created, after the human has accepted the change. An unaccepted change does not write the guide. |
+| **architecture** | `agents/architecture/facts.md` is the index and how the parts fit. There is no `agents/architecture.md`. Each part lives under `agents/architecture/`. The guide of what has worked and what has failed. Not a snapshot, not a history, and not a bug diary. It is not a ban on a better design. When an agent may write a sentence here is [Changing the guide](plans/README.md#changing-the-guide). A plan that replaces a rule writes both blocks when the plan is created, after the human has accepted the change. An unaccepted change does not write the guide. |
 | **acceptance** | `agents/acceptance.md`: when work is complete. Human-owned. |
 | **conflicts** | `agents/conflicts.md`: leftover names and contradictions. Agent-owned. Not a second architecture. |
 | **project** | `agents/project.md`: what the product is. Human-owned. |
@@ -90,7 +90,7 @@ the law for the target words.
 
 | Do not write | Write |
 | --- | --- |
-| `design.md` / design changelog as living law | **architecture.md** + **conflicts.md** |
+| `design.md` / design changelog as living law | **architecture/facts.md** + **conflicts.md** |
 | `HANDOFF.md` as the start-here file | The note on **task.md** |
 | `PRIORITY.md` (ALL-CAPS) as the queue | **priority.md** |
 | A separate `blockers/` item as the unit of work | A **waiting** task that names the blocker |

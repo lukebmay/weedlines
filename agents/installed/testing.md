@@ -1,6 +1,8 @@
 ---
 title: Testing
 order: 70
+requires:
+  - installed/security.md
 ---
 
 # Testing

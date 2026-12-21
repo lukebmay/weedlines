@@ -18,7 +18,7 @@ The user message that assigned you chooses the work.
   first path in that `priority.md`, and that path is under
   `tasks/active/`.
 
-Read [`../architecture.md`](../architecture.md) and every part
+Read [`../architecture/facts.md`](../architecture/facts.md) and every part
 file under [`../architecture/`](../architecture/). That is how
 you know the project. A delegate opens only the parts the brief
 names.

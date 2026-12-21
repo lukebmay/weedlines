@@ -38,6 +38,13 @@ Search `agents/` for that line. Skip `agents/.quarantine/`. Open
 the file whose sentence matches the task. Do not search
 `read_when`.
 
+The agent reads the required files, then the extended file, then
+the file they opened. When the requires links form a cycle, the
+agent starts at the file they opened, reads each file in the cycle
+once, and does not loop. The agent warns the user that the
+dependency is recursive and names the files. Either file in a
+two-file cycle is a valid place to start.
+
 The orchestrator reads only the relevant architecture files. Another
 agent opens the parts the task needs. That rule is
 [`roles/orchestrator.md`](roles/orchestrator.md).
@@ -127,8 +134,9 @@ For one id, use one project form, not a mix. The names are the
 extension and override rows in [`glossary.md`](glossary.md).
 
 Human-owned files are the product README, `project.md`,
-`acceptance.md`, `architecture.md`, and the files under
-`architecture/`. When they may change is
+`acceptance.md`, and the files under
+`architecture/`. How the parts fit is `architecture/facts.md`.
+When they may change is
 [Changing the guide](plans/README.md#changing-the-guide).
 `agents/installed/` is refreshed by `agent-handbook update`. Do not
 hand-edit it.

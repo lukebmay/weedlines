@@ -4,29 +4,27 @@ When to use: Which product part. Open this index, then the one
 part the task names.
 
 **Owner:** human. Agents may propose edits. Apply them only as
-[Changing the guide](plans/README.md#changing-the-guide) says.
+[Changing the guide](../plans/README.md#changing-the-guide) says.
 
 This file is the index of the guide: how the product is supposed
 to work, including the vision that the code has not reached yet.
 It records what has worked and warns about what has failed. It
 is not a snapshot of today's tree, not a log of bugs, and not a
-ban on a better design. Bugs live in [`issues.md`](./issues.md).
+ban on a better design. Bugs live in [`issues.md`](../issues.md).
 
-Each part of the guide lives in one file under
-[`architecture/`](./architecture/). This file says how those
-parts fit and which file to open. It does not restate a part.
-When `architecture/` does not exist yet, this file is the whole
-guide until the parts are split out.
+Each part of the guide lives in one file in this directory.
+This file says how those parts fit and which file to open. It
+does not restate a part. There is no `architecture.md`.
 
 The orchestrator reads this index and every part file. That rule
-is [`roles/orchestrator.md`](roles/orchestrator.md). Another agent
+is [`roles/orchestrator.md`](../roles/orchestrator.md). Another agent
 opens this index and the one part the task names.
 
-Product words: [`architecture/glossary.md`](./architecture/glossary.md).
-Handbook words: [`glossary.md`](./glossary.md). When work is complete:
-[`acceptance.md`](./acceptance.md). How work is run is
-[`handbook.md`](handbook.md). Stone is the stone row in
-[`glossary.md`](./glossary.md).
+Product words: [`glossary.md`](./glossary.md).
+Handbook words: [`glossary.md`](../glossary.md). When work is complete:
+[`acceptance.md`](../acceptance.md). How work is run is
+[`handbook.md`](../handbook.md). Stone is the stone row in
+[`glossary.md`](../glossary.md).
 
 Gaps between this guide and the running code are closed with a plan.
 Do not rewrite the guide to describe leftovers.
@@ -42,7 +40,7 @@ A better design is welcome. If a sentence in this guide is
 a leftover in the code), do not paper over it with a second
 path. Do not silently edit the guide. Do not change the code to
 match a sentence you suspect is stale. Follow
-[Changing the guide](plans/README.md#changing-the-guide).
+[Changing the guide](../plans/README.md#changing-the-guide).
 Opening a plan does not write this file. The new sentence says
 what is true, who does it, and what it does not cover. One
 sentence of why when the choice is easy to undo the wrong way.
@@ -58,7 +56,7 @@ person selects a design, the extension opens a window, and the
 window shows a live preview. An algorithm then emits weed lines:
 cuts that let the person peel each weed area away in one motion.
 A cavern is that problem.
-[`architecture/algorithms.md`](./architecture/algorithms.md) is the rule.
+[`algorithms.md`](./algorithms.md) is the rule.
 
 Three layers do this work. The host talks to Inkscape. The window
 shows the preview and takes the person's choices. The library
@@ -67,7 +65,7 @@ another layer's job.
 
 Every algorithm waits on the same figure check. Surround and
 Conquer is the mode the window opens on. It is one run.
-[`architecture/algorithms.md`](./architecture/algorithms.md)
+[`algorithms.md`](./algorithms.md)
 is the mapping.
 The check, the preview,
 and the way correction arrows go back to Inkscape are specified,
@@ -88,12 +86,12 @@ A run moves in this order.
    the window offers the two return actions under the preview.
 4. The person can run frame, grid, or island-hop, or start
    the surround, when the preflight gate allows that start.
-   [`architecture/preflight.md`](./architecture/preflight.md)
+   [`preflight.md`](./preflight.md)
    is that gate. The library emits the
    weed lines for the mode that cuts. It emits the surround
    only after the person starts that step. The window paints
    them in the weed-line color. What that run cuts is
-   [`architecture/algorithms.md`](./architecture/algorithms.md).
+   [`algorithms.md`](./algorithms.md).
 5. Import reads the result file. A weed-line result brings in
    the border and the weed lines, and the original design only
    when the person included it. A correction-arrow result
@@ -113,12 +111,12 @@ inner workings there too. This index only points.
 
 | When the task is about | Read |
 | --- | --- |
-| A product word | [`architecture/glossary.md`](./architecture/glossary.md) |
-| Figures, dangling ends, overlap, the gate | [`architecture/preflight.md`](./architecture/preflight.md) |
-| Preview paint, swap, arrows, the piece border, return actions | [`architecture/preview.md`](./architecture/preview.md) |
-| The job, the result, import | [`architecture/host.md`](./architecture/host.md) |
-| Frame, grid, island-hop, Surround and Conquer, a cavern | [`architecture/algorithms.md`](./architecture/algorithms.md) |
-| Pause, cancel, logging, how long a step took, the cache | [`architecture/runtime.md`](./architecture/runtime.md) |
-| Install and update | [`architecture/install.md`](./architecture/install.md) |
-| SVG conversion, the Qt binding, or units | [`architecture/boundary.md`](./architecture/boundary.md) |
-| Anchors, segments, handles, or how fill decides an interior | [`architecture/paths.md`](./architecture/paths.md) |
+| A product word | [`glossary.md`](./glossary.md) |
+| Figures, dangling ends, overlap, the gate | [`preflight.md`](./preflight.md) |
+| Preview paint, swap, arrows, the piece border, return actions | [`preview.md`](./preview.md) |
+| The job, the result, import | [`host.md`](./host.md) |
+| Frame, grid, island-hop, Surround and Conquer, a cavern | [`algorithms.md`](./algorithms.md) |
+| Pause, cancel, logging, how long a step took, the cache | [`runtime.md`](./runtime.md) |
+| Install and update | [`install.md`](./install.md) |
+| SVG conversion, the Qt binding, or units | [`boundary.md`](./boundary.md) |
+| Anchors, segments, handles, or how fill decides an interior | [`paths.md`](./paths.md) |

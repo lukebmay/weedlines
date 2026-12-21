@@ -1,6 +1,10 @@
 ---
 title: Scripting
 order: 40
+requires:
+  - installed/ansi-colors.md
+  - installed/comments.md
+  - installed/security.md
 ---
 
 # Scripting

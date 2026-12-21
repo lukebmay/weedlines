@@ -12,7 +12,7 @@ taught as law.
 
 Two lists. This is not a second architecture, glossary, or plan.
 Target words: [`glossary.md`](./glossary.md). Target system:
-[`architecture.md`](./architecture.md). The rules for these two
+[`architecture/facts.md`](./architecture/facts.md). The rules for these two
 lists are in this file.
 
 **Active** is a fight between living rules. Do not implement either

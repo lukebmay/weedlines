@@ -9,7 +9,7 @@ order: 40
 **Owner:** agent. Agents read and write this file.
 
 Bugs live here. They are not stone, and they are not the design.
-How the product is built stays in [`architecture.md`](./architecture.md).
+How the product is built stays in [`architecture/facts.md`](./architecture/facts.md).
 A product check stays in [`acceptance.md`](./acceptance.md). A fix
 still needs a test ([`testing.md`](./testing.md)). Closing a row
 does not replace that test.

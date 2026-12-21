@@ -16,7 +16,7 @@ Conquer is not added.
 ## Guide
 
 - [`../../handbook.md`](../../handbook.md) (Source files)
-- [`../../architecture.md`](../../architecture.md)
+- [`../../architecture/facts.md`](../../architecture/facts.md)
 - [`../../architecture/algorithms.md`](../../architecture/algorithms.md)
 - [`../../architecture/preflight.md`](../../architecture/preflight.md)
 - [`../../architecture/runtime.md`](../../architecture/runtime.md)

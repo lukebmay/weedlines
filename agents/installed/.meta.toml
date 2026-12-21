@@ -1,8 +1,8 @@
 schema = 1
 tool_version = "0.7.1"
-catalog_version = "0.9.24"
+catalog_version = "0.9.25"
 installed_at = "2026-10-27T21:08:00+00:00"
-updated_at = "2026-12-21T21:54:41+00:00"
+updated_at = "2026-12-21T22:51:57+00:00"
 
 [[files]]
 id = "ansi-colors"
@@ -71,8 +71,8 @@ read_when = "Writing or editing markdown docs, plans, tasks, or README prose."
 [[files]]
 id = "scripting"
 path = "scripting.md"
-version = "2.12.0"
-sha256 = "7c85e0cc199e91e3b1e6f812faa5c5f163a9504dd085df349bb2d387dba72fa2"
+version = "2.12.1"
+sha256 = "eca3fd1f3f2574bd99a4f10287dbe2165c28241f32714d9464ef483333330d7c"
 title = "Scripting"
 read_when = "Writing or changing shell/Python scripts, installers, CLI tools, bin entries, or launching user-visible apps from a Grok agent."
 
@@ -87,7 +87,7 @@ read_when = "Before a checkout on another machine, open this file. Also before S
 [[files]]
 id = "testing"
 path = "testing.md"
-version = "3.1.4"
-sha256 = "23f9eac5c6735e0fcf54be92955918c5b97f8610251a953a963a09c3fe37c714"
+version = "3.1.5"
+sha256 = "15448baab6bc01e390cfc589d629cbeeb2c9193151a50196180ea3398479263e"
 title = "Testing"
 read_when = "Adding tests, changing test strategy, or enabling an optional feature."

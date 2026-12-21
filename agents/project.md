@@ -7,17 +7,21 @@
 
 ## What this is
 
-(one paragraph: what the product is, who it is for)
+Inkscape extension and shared solvers for weed cuts on vinyl (and similar) designs.
 
-How it is built: [`architecture.md`](./architecture.md). Words:
+How it is built: [`architecture/facts.md`](./architecture/facts.md). Words:
 [`glossary.md`](./glossary.md). Product checks:
 [`acceptance.md`](./acceptance.md). Bugs:
 [`issues.md`](./issues.md).
 
 ## Stack
 
-- (languages, runtimes, important tools)
+- An Inkscape extension.
+- Python.
+- A Qt binding, one of PyQt5, PyQt6, or PySide6.
+- Optional `pyclipper` for island-hop.
+- pytest in the dev extra.
 
 ## Conventions
 
-(env prefixes, offline/network rules, paths — fill in)
+`WEEDLINES_LOG` unset or `0` is quiet, and `WEEDLINES_LOG=1` logs decisions. `./install` installs the editable package and the Inkscape extension. `weedlines install` symlinks into `~/.config/inkscape/extensions`.
