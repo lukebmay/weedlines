@@ -276,6 +276,27 @@ second ask. Foreign-host apply still follows `security.md`.
 - zsh: prefer `--key=value`; `zparseopts` when needed
 - Destructive ops pair with `--force` for non-interactive
 
+## Command words and user labels (FIRM)
+
+A command word is defined by the program. A user label is chosen by
+the person. A store, a secret, and a profile are user labels.
+
+A slot that takes a user label takes only a user label. A command
+word written there is that label. The person does not have to avoid
+command words when choosing a name.
+
+A slot that takes a command word takes only a command word. An
+unknown word in that slot is an unknown command. It is not a user
+label.
+
+Choosing an object and then running a command is a command word,
+then the label (`use NAME`, `once NAME COMMAND`). The label does
+not sit in the command slot.
+
+Do not keep a reserved-name list so labels cannot match command
+words. A new command would make an old label illegal, or an old
+label would hide the new command.
+
 ## Shell
 
 `set -euo pipefail` · `local` · quote vars · `[[ ]]` · `trap` cleanup · `emulate -L zsh` when sourced · `exec` final command in env wrappers.

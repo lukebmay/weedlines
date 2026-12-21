@@ -4,12 +4,15 @@
 
 ## Goal
 
-The catalog installed here is 0.9.23. It was 0.9.20.
-A later agent brings the code in line with
-`agent-handbook changelog 0.9.20`. This plan does not
+The catalog was 0.9.23 and is now 0.9.24. A later
+agent brings the code in line with
+`agent-handbook changelog 0.9.23`. This plan does not
 make those product edits. Each correction is a
 `handbook-<topic>` plan, and this file lists them.
 This plan stays off the queue.
+
+`agents/agent-handbook.toml` was written from the ids
+already installed. No note left an id out.
 
 ## Guide
 
@@ -22,10 +25,10 @@ the changelog into this plan.
 ## Checks
 
 `catalog_version` in `agents/installed/.meta.toml` is
-`0.9.23`. `agent-handbook update` refreshed git to
-2.3.1 and scripting to 2.11.0. It left root `AGENTS.md`.
-It did not migrate a legacy layout. Nothing moved out
-of `agents/installed/`. `agents.py` was not restored.
+`0.9.24`. `agent-handbook update` refreshed scripting
+to 2.12.0. It left root `AGENTS.md`. It did not
+migrate a legacy layout. Nothing moved out of
+`agents/installed/`. `agents.py` was not restored.
 This plan is absent from [`../../priority.md`](../../priority.md).
 
 ## This tree
@@ -34,31 +37,30 @@ The handbook plans opened for 0.9.18 are finished.
 That `handbook-update` is archived. Later handbook
 plans use the `handbook-` prefix.
 
-`agents/handbook.md` matched the pre-0.9.23 seed.
-Its Handbook updates section now points at
-`agents/handbook-updates.md`.
-
-`agents/roles/delegate.md` and
-`agents/roles/orchestrator.md` are rewritten guides.
-This update does not edit them. The regression
-sentence and the disposable-pass link stay out of
-those files.
+Catalog 0.9.24 changed no handbook seeds. This
+update does not edit `agents/handbook.md`, the role
+files, `agents/plans/README.md`, or the architecture
+files.
 
 Read on this update:
 
 - [handbook-xdg](../handbook-xdg/plan.md) still waits
-  on the human for the runtime sentences. It named
-  scripting 2.10.0, and that file told a resolver to
-  append `hosts/<hostname>`. The installed rule does
-  not. The plan now follows the installed scripting
-  file and forbids that directory. It stays at rank
-  5. It was already on the queue. This update does
-  not add it again. Not dropped.
+  on the human for the runtime sentences. It does not
+  keep a reserved-name list, reject a user label
+  because it equals a command word, or put a user
+  label in a command slot. Not rewritten. Not
+  dropped. It stays at rank 5. It was already on the
+  queue. This update does not add it again.
 - [source-split](../source-split/plan.md) uses 1200
-  lines. 0.9.23 does not change that count. Not
+  lines. 0.9.24 does not change that count. Not
   rewritten. Not dropped.
 - The other active plans do not disagree with the
-  installed handbook. Not rewritten. Not dropped:
+  installed handbook. None tells an agent to keep a
+  reserved-name list so a user label cannot match a
+  command word, to reject a user label because it
+  equals a command word, or to put a user label in a
+  slot that takes a command. Not rewritten. Not
+  dropped:
   [border-ask](../border-ask/plan.md),
   [preview-color-picker](../preview-color-picker/plan.md),
   [accept-self-overlap](../accept-self-overlap/plan.md),
@@ -82,9 +84,10 @@ Read on this update:
   [ready-fixes](../ready-fixes/plan.md),
   and [piece-border](../piece-border/plan.md).
 
-Archived plans were not reopened. No plan was dropped.
-The uncommitted removal of `agents/plans/waste-width/`
-was left untouched. That plan was not reopened.
+`_template` was not a plan. Archived plans were not
+reopened. No plan was dropped. The uncommitted
+removal of `agents/plans/waste-width/` was left
+untouched. That plan was not reopened.
 
 ## Leftover
 
@@ -102,7 +105,8 @@ pass `--all`. Do not open a plan only for that.
 
 ## Corrections
 
-No new `handbook-<topic>` plan was opened.
+Nothing lags the command-words rule. No new
+`handbook-<topic>` plan was opened.
 [handbook-xdg](../handbook-xdg/plan.md) remains the
 earlier correction. No product file namespaces a home
 by hostname. No product file copies an uncommitted

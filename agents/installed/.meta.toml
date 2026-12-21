@@ -1,8 +1,8 @@
 schema = 1
 tool_version = "0.7.1"
-catalog_version = "0.9.23"
+catalog_version = "0.9.24"
 installed_at = "2026-10-27T21:08:00+00:00"
-updated_at = "2026-12-18T16:25:46+00:00"
+updated_at = "2026-12-21T21:54:41+00:00"
 
 [[files]]
 id = "ansi-colors"
@@ -71,8 +71,8 @@ read_when = "Writing or editing markdown docs, plans, tasks, or README prose."
 [[files]]
 id = "scripting"
 path = "scripting.md"
-version = "2.11.0"
-sha256 = "3561db80440305190a76b43d56bcb07b799953a58d50c79490881b7e89080a1c"
+version = "2.12.0"
+sha256 = "7c85e0cc199e91e3b1e6f812faa5c5f163a9504dd085df349bb2d387dba72fa2"
 title = "Scripting"
 read_when = "Writing or changing shell/Python scripts, installers, CLI tools, bin entries, or launching user-visible apps from a Grok agent."
 
