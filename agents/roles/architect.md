@@ -1,3 +1,7 @@
+---
+role: architect
+---
+
 # Architect
 
 When to use: Your prompt says you are a delegate and names the architect role.

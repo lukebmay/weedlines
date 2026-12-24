@@ -23,7 +23,7 @@ opens this index and the one part the task names.
 Product words: [`glossary.md`](./glossary.md).
 Handbook words: [`glossary.md`](../glossary.md). When work is complete:
 [`acceptance.md`](../acceptance.md). How work is run is
-[`handbook.md`](../handbook.md). Stone is the stone row in
+[`installed/handbook.md`](../installed/handbook.md). Stone is the stone row in
 [`glossary.md`](../glossary.md).
 
 Gaps between this guide and the running code are closed with a plan.

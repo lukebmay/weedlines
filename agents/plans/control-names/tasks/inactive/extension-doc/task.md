@@ -66,7 +66,7 @@ is that control list only. Other dirty files belong to
 other control-names tasks and are not this change. The
 **Apply layer & Close** sentence was left on purpose. That
 mismatch is already filed as
-`agents/plans/_bugs/tasks/active/apply-layer/task.md`. Do
+`agents/plans/bugs/tasks/active/apply-layer/task.md`. Do
 not treat it as a defect here. **Collar (island-hop)**
 remains in the units section. The page does not describe
 conquer. No file under `tests/` reads this page. The pass

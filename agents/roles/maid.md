@@ -1,3 +1,7 @@
+---
+role: maid
+---
+
 # Maid
 
 When to use: Your prompt says you are a delegate and names the maid role.

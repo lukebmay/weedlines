@@ -1,3 +1,7 @@
+---
+role: orchestrator
+---
+
 # Orchestrator
 
 When to use: The user said "Orchestrate this task" or "Orchestrate
@@ -73,7 +77,7 @@ first. Do not do that survey yourself.
 
 When a delegate reports a bug, file it in that turn. If the work
 is ending, file it before you stop. An issues row records it, and
-a task under `plans/_bugs/` is the plan. Create that perpetual
+a task under `plans/bugs/` is the plan. Create that perpetual
 plan on the first one. List it on
 [`../priority.md`](../priority.md) in the same turn. Give it a
 rank. The ranks are [`../plans/README.md`](../plans/README.md).

@@ -13,7 +13,7 @@ owns. The subdirectory indexes stay where they are.
 ## Guide
 
 The shape is the Source files section in
-[`../../handbook.md`](../../handbook.md). This plan does
+[`../../installed/handbook.md`](../../installed/handbook.md). This plan does
 not change product behavior.
 
 ## Checks

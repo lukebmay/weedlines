@@ -55,6 +55,6 @@ file. That install is this update.
   on the human for the runtime sentences. It stays on
   the queue at rank 5. This update does not add it again.
 - [handbook-bugs-dir](../handbook-bugs-dir/plan.md) records
-  the move from `plans/_bugs/` to `plans/bugs/`. This
-  update does not do that move.
+  the move from `plans/_bugs/` to `plans/bugs/`. That
+  move is done.
 

@@ -78,11 +78,13 @@ not waiting. Within one rank, the list order stands.
 
 ## Perpetual plans
 
-A directory whose name starts with `_` stays open. It is not
-archived. `_bugs` and `_inbox` are part of the shape.
+`bugs` stays open. It is not archived. A leading underscore
+hides a directory, which is why this plan has none. `_inbox`
+and `_template` keep the underscore, and a directory whose
+name starts with `_` is not archived.
 
-- `_bugs` holds bug reports and fixes. A reported bug is enough
-  to create `_bugs`. The first step verifies it. An unconfirmed
+- `bugs` holds bug reports and fixes. A reported bug is enough
+  to create `bugs`. The first step verifies it. An unconfirmed
   report is closed. The first one creates that perpetual plan.
   The plan does not replace the issues row. An issues row still
   records the bug ([`../issues.md`](../issues.md)).
@@ -90,7 +92,7 @@ archived. `_bugs` and `_inbox` are part of the shape.
   its own plan. A minor change asked in chat is a task here.
   Do not create `_inbox` until a message asks.
 
-Verified debt is a normal plan. It is not a task under `_bugs`
+Verified debt is a normal plan. It is not a task under `bugs`
 or `_inbox`.
 
 ## Archive
@@ -98,9 +100,10 @@ or `_inbox`.
 When a plan is done, the orchestrator removes it from the
 project queue and moves the directory to
 `plans/.archived/<name>/` in that same turn. A done plan
-that is still listed is the same move. A perpetual plan,
-a name that starts with `_`, stays. A normal listing
-hides that directory. Do not open it to choose work.
+that is still listed is the same move. `bugs` stays, and so
+does a directory whose name starts with `_`. A normal listing
+hides a directory whose name starts with `_`. Do not open a
+hidden directory to choose work.
 
 ## Templates
 

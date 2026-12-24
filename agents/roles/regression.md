@@ -1,3 +1,7 @@
+---
+role: regression
+---
+
 # Regression
 
 When to use: Your prompt says you are a delegate and names the regression role.

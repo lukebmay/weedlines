@@ -1,5 +1,7 @@
 # Product checks
 
+When to use: Checking whether the product still does what it should.
+
 **Owner:** human. Agents may propose edits. Apply them only as
 [Changing the guide](plans/README.md#changing-the-guide) says.
 

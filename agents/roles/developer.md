@@ -1,3 +1,7 @@
+---
+role: developer
+---
+
 # Developer
 
 When to use: Your prompt says you are a delegate and names the developer role.

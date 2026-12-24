@@ -26,7 +26,7 @@ the law for the target words.
 | **leftover** | Code or an old name that lags a settled handbook rule. Track it under **Leftovers** in `conflicts.md`. Do not mint more of it. |
 | **active conflict** | Two living rules disagree. Track it under **Active** in `conflicts.md`. Do not implement either side until the human picks. |
 | **one home per fact** | A rule lives in exactly one file. Other files link; they do not restate. |
-| **catalog** | Portable guideline fragments under `agents/installed/`, refreshed by `agent-handbook`. Who owns a handbook file is [`handbook.md`](handbook.md). |
+| **catalog** | Portable guideline fragments under `agents/installed/`, refreshed by `agent-handbook`. Who owns a handbook file is [`installed/handbook.md`](installed/handbook.md). |
 | **extension** | The link is front matter `extends:` with one path. There is no `extensions/` directory. |
 | **override** | There is no `overrides/` directory. A user file does not replace an installed file. |
 | **human-owned** | A file the agent-handbook has delegated to a human. The files and when they may change are [Changing the guide](plans/README.md#changing-the-guide). |

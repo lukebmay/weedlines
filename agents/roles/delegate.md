@@ -1,3 +1,7 @@
+---
+role: delegate
+---
+
 # Delegate
 
 When to use: Your prompt says you are a delegate.

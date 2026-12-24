@@ -1,3 +1,7 @@
+---
+role: code-reviewer
+---
+
 # Code reviewer
 
 When to use: Your prompt says you are a delegate and names the code reviewer role.

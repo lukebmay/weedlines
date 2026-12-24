@@ -1,5 +1,7 @@
 # Project
 
+When to use: What this product is, who it is for, and the stack.
+
 **Owner:** human. Agents may propose edits. Apply them only as
 [Changing the guide](plans/README.md#changing-the-guide) says.
 

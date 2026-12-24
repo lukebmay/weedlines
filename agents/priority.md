@@ -35,7 +35,7 @@ A waiting plan stays under its rank. The notes say why. Skip it.
 | [start-disabled-reason](plans/start-disabled-reason/plan.md) | The tooltip is in. No open task. Skip it. |
 | [control-names](plans/control-names/plan.md) | The pages name the run controls. No open task. Skip it. |
 | [surround-and-conquer](plans/surround-and-conquer/plan.md) | The surround outline remains. The sheet reduction is in [`architecture/algorithms.md`](architecture/algorithms.md). Do not invent the smoothness formula or an internal-surround distance. Neither is a new number. |
-| [_bugs](plans/_bugs/plan.md) | No open task. The directory stays open. |
+| [bugs](plans/bugs/plan.md) | No open task. The directory stays open. |
 | [responsive-run](plans/responsive-run/plan.md) | The responsive stage is met. No open task. Skip it. |
 | [segment-publish](plans/segment-publish/plan.md) | The publish stage is met. No open task. Skip it. |
 | [island-segments](plans/island-segments/plan.md) | The splits stage is met. No open task. Skip it. |

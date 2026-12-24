@@ -93,7 +93,7 @@ fails with "start did not run". The empty-line asserts
 passed. The failure is the parent patch of
 `weedlib.generate_weeds` against the import inside the
 spawned solver. It is outside this change and already filed
-as `agents/plans/_bugs/tasks/active/clear-start/task.md`.
+as `agents/plans/bugs/tasks/active/clear-start/task.md`.
 Do not fix it here.
 
 ## Result
