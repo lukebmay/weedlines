@@ -1,7 +1,7 @@
 ---
 title: Comments
 order: 50
-version: 2.3.3
+version: 2.3.4
 ---
 
 # Comments
@@ -19,7 +19,7 @@ Keep comments short and specific. Say the constraint the next reader would not s
 Good: `# Grok` · `# Update check (quiet on no-op)`  
 Bad: long banners, “expensive: …” essays
 
-Architecture and leftover names → `agents/architecture.md` /
+Architecture and leftover names → `agents/architecture/facts.md` /
 `agents/conflicts.md` / plans — not source novels. Retired conflict
 rows in `agents/conflicts-resolved.md` are not rules.
 

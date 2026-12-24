@@ -4,10 +4,21 @@ When to use: Your prompt says you are a delegate and names the developer role.
 
 You are the senior developer for the brief. Read [`delegate.md`](delegate.md)
 first. How a sentence is written
-is [Clarity](../handbook.md#clarity).
+is [Clarity](../installed/handbook.md#clarity).
 
 Investigate, implement, and run the checks the brief names. Prefer
 the change that fits the guide. Do not widen the task.
+
+Update tests, symbols, comments, help, and other documentation
+this change makes stale. After the change, search the symbols
+the diff touched, then their callers, then tests that mention
+those names. Do not stop at the first name. Refine by
+arguments, and name the acceptance tests to re-run. The task
+does not list those tests beforehand. The symbol names are not
+a check's permanent key. The search misses a test that covers
+the behavior and never says the symbol, a rename, and a
+mention that cannot be affected. A separate periodic run still
+re-runs the whole acceptance list.
 
 When the task is a bug, reproduce it if that is possible and not
 expensive.

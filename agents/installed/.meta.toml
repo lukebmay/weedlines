@@ -1,8 +1,8 @@
 schema = 1
-tool_version = "0.7.1"
-catalog_version = "0.9.25"
+tool_version = "0.8.0"
+catalog_version = "0.9.28"
 installed_at = "2026-10-27T21:08:00+00:00"
-updated_at = "2026-12-21T22:51:57+00:00"
+updated_at = "2026-12-24T22:09:44+00:00"
 
 [[files]]
 id = "ansi-colors"
@@ -15,16 +15,16 @@ read_when = "Adding terminal colors, formatting CLI output, or launching user-vi
 [[files]]
 id = "comments"
 path = "comments.md"
-version = "2.3.3"
-sha256 = "9f559e45d73ee3d47b02ed58eaac40147307b692b4e8f1325f22968e8043c736"
+version = "2.3.4"
+sha256 = "582bc26e817e5f889b3521ad80cb112c21981c35ebb07ca3449b9dee5ce35e4f"
 title = "Comments"
 read_when = "Adding or editing source comments."
 
 [[files]]
 id = "documentation"
 path = "documentation.md"
-version = "4.9.4"
-sha256 = "c7264551333128234a323487f5372704e81cd05927e058bb6fe249d155413c43"
+version = "4.9.5"
+sha256 = "da8731e1587f135c390b23cd6ac9229bedc9c10d8c03ed353e788ddf8511f2a3"
 title = "Documentation"
 read_when = "Writing architecture, user docs, human-facing checklists, or choosing where “why” lives."
 
@@ -35,6 +35,14 @@ version = "2.3.1"
 sha256 = "9a744e3be6244db1571d408ccb820bd43f68d4ed87008b5961de3fa75e2491d8"
 title = "Git"
 read_when = "Before any commit, push, branch, merge, rebase, or release-ladder work."
+
+[[files]]
+id = "handbook"
+path = "handbook.md"
+version = "1.0.0"
+sha256 = "06279ccab5cd3ec1a6c7a418e8812f965b60f2a7fd88f887fb8902304fac4898"
+title = "Handbook"
+read_when = "ALWAYS"
 
 [[files]]
 id = "human-config"
@@ -71,8 +79,8 @@ read_when = "Writing or editing markdown docs, plans, tasks, or README prose."
 [[files]]
 id = "scripting"
 path = "scripting.md"
-version = "2.12.1"
-sha256 = "eca3fd1f3f2574bd99a4f10287dbe2165c28241f32714d9464ef483333330d7c"
+version = "2.12.2"
+sha256 = "683d372d63e8ad97a26533a290b28380d74edb987d73c91d10218c1d1de6acf8"
 title = "Scripting"
 read_when = "Writing or changing shell/Python scripts, installers, CLI tools, bin entries, or launching user-visible apps from a Grok agent."
 
@@ -87,7 +95,7 @@ read_when = "Before a checkout on another machine, open this file. Also before S
 [[files]]
 id = "testing"
 path = "testing.md"
-version = "3.1.5"
-sha256 = "15448baab6bc01e390cfc589d629cbeeb2c9193151a50196180ea3398479263e"
+version = "3.1.6"
+sha256 = "2aa3cfae514654772ac1a7634c76bef80302d74b6ddc47ec8f3d010f7cee338c"
 title = "Testing"
 read_when = "Adding tests, changing test strategy, or enabling an optional feature."

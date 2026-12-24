@@ -1,3 +1,9 @@
+---
+title: Handbook
+order: 15
+version: 1.0.0
+---
+
 # Handbook
 
 When to use: ALWAYS
@@ -11,14 +17,16 @@ in this file.
 
 ## What is in force
 
-`AGENTS.md` is injected on every turn. It only tells the agent to
-read `agents/installed/security.md`, `agents/installed/git.md`, and
-`agents/handbook.md`. `agent-handbook init` and `agent-handbook
-update` overwrite root `AGENTS.md` from the catalog seed. They do
-not rewrite the other handbook files. Do not restore `agents.py`.
+`AGENTS.md` is injected on every turn. `AGENTS.md` carries these
+immediate rules and names `agents/installed/security.md`,
+`agents/installed/git.md`, and `agents/installed/handbook.md`.
+`agent-handbook init` and `agent-handbook update` overwrite root
+`AGENTS.md` from the catalog seed and refresh `agents/installed/`,
+including this file. They do not rewrite the other handbook files.
+Do not restore `agents.py`.
 Do not hand-edit `agents/installed/`.
 
-If `project.md` or `architecture.md` is still the blank template,
+If `project.md` or `architecture/facts.md` is still the blank template,
 the orchestrator asks the human whether to proceed without them,
 and does not delegate and does not guess. A delegate does not ask
 the human. It returns the question in the summary and does not edit.
@@ -26,17 +34,26 @@ the human. It returns the question in the summary and does not edit.
 `agents/.quarantine/` is not in force. A listing hides it.
 Do not follow a file there. There is no `agents.py`.
 
-The procedure is this file, [`roles/`](roles/),
-[`plans/README.md`](plans/README.md), and
-[`versions.md`](versions.md). There is no `general.md`.
+The procedure is this file, [`roles/`](../roles/),
+[`plans/README.md`](../plans/README.md), and
+[`versions.md`](../versions.md). There is no `general.md`.
 
 ## Finding a rule
 
-Do not keep a second index. Open every file whose `When to use:`
+Do not keep a second index. Do not generate a directory index.
+`When to use:` stays the router. Open every file whose `When to use:`
 line is `ALWAYS`. Every other file has exactly one such line.
 Search `agents/` for that line. Skip `agents/.quarantine/`. Open
 the file whose sentence matches the task. Do not search
 `read_when`.
+
+When the prompt names a role, open `installed/roles/<leaf>.md` if
+that file is installed, and every user file under `agents/` except
+`installed/` and `.quarantine/` whose `role:` is that leaf or whose
+`extends:` points at that role. The role name is not a path.
+
+Read `requires:` paths, then the extended file, then this file.
+`requires` is not an extend.
 
 The agent reads the required files, then the extended file, then
 the file they opened. When the requires links form a cycle, the
@@ -45,9 +62,16 @@ once, and does not loop. The agent warns the user that the
 dependency is recursive and names the files. Either file in a
 two-file cycle is a valid place to start.
 
-The orchestrator reads only the relevant architecture files. Another
-agent opens the parts the task needs. That rule is
-[`roles/orchestrator.md`](roles/orchestrator.md).
+A name is either `name.md` or `name/`. If both exist, the directory
+is in force.
+
+Bugs are `agents/plans/bugs/`, with no leading underscore. The queue
+stays `agents/priority.md`. A plan's own task list stays
+`plans/<name>/priority.md`.
+
+What the orchestrator reads is
+[`roles/orchestrator.md`](../roles/orchestrator.md). Another agent
+opens the parts the task needs.
 
 ## Source files
 
@@ -131,13 +155,12 @@ are lowercase except names an external standard requires
 
 Do not keep a second full copy of a catalog file under `agents/`.
 For one id, use one project form, not a mix. The names are the
-extension and override rows in [`glossary.md`](glossary.md).
+extension and override rows in [`glossary.md`](../glossary.md).
 
 Human-owned files are the product README, `project.md`,
 `acceptance.md`, and the files under
-`architecture/`. How the parts fit is `architecture/facts.md`.
-When they may change is
-[Changing the guide](plans/README.md#changing-the-guide).
+`architecture/`. When they may change is
+[Changing the guide](../plans/README.md#changing-the-guide).
 `agents/installed/` is refreshed by `agent-handbook update`. Do not
 hand-edit it.
 
@@ -157,14 +180,14 @@ The end is a useful product. Matching a bad design exactly is
 not the end.
 
 How the guide changes is
-[Changing the guide](plans/README.md#changing-the-guide).
+[Changing the guide](../plans/README.md#changing-the-guide).
 A change the human has not accepted asks first and does not
 edit the guide yet. A plan which replaces a human-owned
 rule, after the human has accepted that change, writes the
 two blocks in the turn the plan is created.
 
 A part file that still says the human owns it follows
-[Changing the guide](plans/README.md#changing-the-guide).
+[Changing the guide](../plans/README.md#changing-the-guide).
 
 ## Clarity
 
@@ -185,7 +208,7 @@ edit, commit, or delegate until the human answers in this chat.
 
 A chat answer is for this session. It is not a file. Write it
 down only when
-[Changing the guide](plans/README.md#changing-the-guide)
+[Changing the guide](../plans/README.md#changing-the-guide)
 says the guide or a product check may change, or when the task
 note would otherwise leave the next agent guessing. Do not open
 a conflict row, an issues row, or an architecture paragraph to
@@ -196,21 +219,21 @@ context changed the meaning.
 
 ## Plans and tasks
 
-The shape is [`plans/README.md`](plans/README.md). Read it when
+The shape is [`plans/README.md`](../plans/README.md). Read it when
 you create, file, or prioritize a plan or a task. Copy
-[`plans/_template/`](plans/_template/) when you create a plan.
+[`plans/_template/`](../plans/_template/) when you create a plan.
 
-[`priority.md`](priority.md) lists which plans come next. A plan's
+[`priority.md`](../priority.md) lists which plans come next. A plan's
 own `priority.md` lists that plan's tasks. A plan has a rank.
-The numbers are [`plans/README.md`](plans/README.md). A move
+The numbers are [`plans/README.md`](../plans/README.md). A move
 from one handbook version group to the next is
-[`versions.md`](versions.md).
+[`versions.md`](../versions.md).
 
 ## Handbook updates
 
 Updating the agent handbook, or rolling the catalog out
 to repos that already use it, is
-[`handbook-updates.md`](handbook-updates.md).
+[`handbook-updates.md`](../handbook-updates.md).
 
 ## Your role
 
@@ -223,13 +246,13 @@ A role is assigned only in one of these ways:
 
 1. The user says "Orchestrate this task" or "Orchestrate the
    prioritized work", or runs `/orchestrate`. Read
-   [`roles/orchestrator.md`](roles/orchestrator.md) and follow it.
+   [`roles/orchestrator.md`](../roles/orchestrator.md) and follow it.
 1. Your prompt says you are a delegate. Read
-   [`roles/delegate.md`](roles/delegate.md) and follow it.
+   [`roles/delegate.md`](../roles/delegate.md) and follow it.
 1. Your prompt names `developer` (a senior developer),
    `code reviewer`, `architect`, `maid`, or `regression`.
    Read that role file as well.
 
-Role files live in [`roles/`](roles/). The prompt that assigns the
+Role files live in [`roles/`](../roles/). The prompt that assigns the
 role is what makes it true. A file cannot assign a role to the
 agent who merely opened it.

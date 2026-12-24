@@ -23,7 +23,7 @@ Language style: `agents/languages/<lang>.md` when relevant. In-repo formatter/LS
 - Fail gracefully; solid errors/exit codes
 - Colors: `ansi-colors.md`. `NO_COLOR` and `TERM=dumb` stay on for output the agent parses, and come off only for a program a person will look at.
 - Comments: `comments.md`
-- File size is `Source files` in `agents/handbook.md`
+- File size is `Source files` in `agents/installed/handbook.md`
 - Almost never emoji in code (except test ✓/X)
 
 ## Missing dependencies (FIRM)

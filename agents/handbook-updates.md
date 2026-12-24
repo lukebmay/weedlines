@@ -10,10 +10,11 @@ are `agent-handbook changelog <version>`. The file is
 older one when they describe the same rule. Skip the
 older entry. Versions before 0.9.15 have no entry.
 
-A tree is on agent-handbook when `agents/handbook.md`
-and `agents/roles/` exist, and root `agents.py` is
-absent or is the retired stub that does not compose
-`AGENTS.md`. Leave a tree whose `agents.py` composes
+A tree is on agent-handbook when `agents/roles/`
+exists, root `agents.py` is absent or is the retired
+stub that does not compose `AGENTS.md`, and either
+`agents/installed/handbook.md` or `agents/handbook.md`
+exists. Leave a tree whose `agents.py` composes
 `AGENTS.md`. Do not `init`, `migrate`, or
 `migrate-layout` that tree.
 
@@ -31,14 +32,35 @@ and root `AGENTS.md`. It does not copy
 that already has those files. Carry the seed changes
 since the recorded version:
 
-- Insert a missing section into `agents/handbook.md`.
-  Keep a sentence the project added.
-- Leave a project `architecture.md` that is no longer
-  the blank seed. Apply the seed change only when
+- The every-turn handbook file is
+  `agents/installed/handbook.md`. Do not insert a
+  section into `agents/handbook.md`. Do not keep
+  that path as the file root `AGENTS.md` names.
+  After update has installed
+  `agents/installed/handbook.md` and root
+  `AGENTS.md` names it, remove a project
+  `agents/handbook.md` that has no `extends:`.
+- How the parts fit is
+  `agents/architecture/facts.md`. There is no
+  `agents/architecture.md`. A file at that path
+  is not how the parts fit. Do not recreate that
+  file. Apply a seed change to `facts.md` only
+  when that file is still the seed.
+- Leave each other handbook seed the command
+  does not copy when the project has rewritten
+  that file. Apply the seed change only when
   that file is still the seed.
-- Do the same for the other handbook seeds the
-  command does not copy. Leave a file the project
-  has rewritten.
+- A project that already has
+  `agents/roles/developer.md` or
+  `agents/roles/code-reviewer.md` still receives
+  the new follow-through sentences from that seed,
+  even when the file is no longer the seed. Add
+  the sentences about documentation this change
+  makes stale, and about the acceptance tests
+  named from the symbols the diff touched. Do not
+  replace the file with the seed. Keep a sentence
+  the project added. Do not add that duty to the
+  regression role.
 
 Do not hand-edit `agents/installed/` or root
 `AGENTS.md`. Do not edit the catalog during a

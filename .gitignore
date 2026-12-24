@@ -9,3 +9,4 @@ build/
 venv/
 *.enamlc
 .DS_Store
+.*.lock

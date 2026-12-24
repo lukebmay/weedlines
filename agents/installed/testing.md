@@ -61,7 +61,8 @@ A test covers one check. Add it only when a wrong result would still pass the te
 
 ## Architecture is the test spec (FIRM)
 
-Tests encode the **product contract** (`agents/architecture.md`,
+Tests encode the **product contract** (`agents/architecture/facts.md`,
+the parts under `agents/architecture/`,
 `agents/acceptance.md`, user-visible behavior), not the current
 implementation.
 

@@ -1,7 +1,7 @@
 ---
 title: Documentation
 order: 60
-version: 4.9.4
+version: 4.9.5
 ---
 
 # Documentation
@@ -33,7 +33,7 @@ human checklist.
 | --- | --- |
 | Product README (install and usage) | Repo-root `README.md`. **Human-owned.** Agents read it; write only as Changing the guide in `agents/plans/README.md` says. Anything beyond install and basic usage belongs in `docs/`. |
 | What the product is | `agents/project.md` |
-| How it is built and how it runs (the guide) | `agents/architecture.md`, the index and how the parts fit. One part is `agents/architecture/<part>.md` when that directory exists. Until a project has that directory, `agents/architecture.md` is the whole guide. What the guide refuses to become is the stone row in `agents/glossary.md` |
+| How it is built and how it runs (the guide) | `agents/architecture/facts.md` is how the parts fit and which file to open. There is no `agents/architecture.md`. Each part is `agents/architecture/<part>.md`. What the guide refuses to become is the stone row in `agents/glossary.md` |
 | What words mean | `agents/glossary.md` |
 | Open rule conflicts and leftovers | `agents/conflicts.md`. **Active** and **Leftovers**. The rules are in that file |
 | Retired conflict decisions | `agents/conflicts-resolved.md`. Not rules. The rules are in that file |
@@ -44,14 +44,14 @@ human checklist.
 | Named code APIs | `docs/dev/` when the project has one |
 
 Agents do not take product rules from `docs/`. Target behavior is
-the guide (`architecture.md` and, when present, `architecture/`)
+the guide (`agents/architecture/facts.md` and the parts under `agents/architecture/`)
 and `acceptance.md`. `docs/user/` is human-facing.
 `docs/dev/` is a code map and API catalog that can lag; if it disagrees
 with architecture, architecture wins.
 
 Do not add a second architecture, glossary, or acceptance in a plan,
 priority note, or conflict row. Conflicts, stone, and what a lock
-contains: the project's `agents/handbook.md` and the stone row in `agents/glossary.md`. User-visible behavior updates
+contains: the project's `agents/installed/handbook.md` and the stone row in `agents/glossary.md`. User-visible behavior updates
 `docs/user/` in the same effort.
 
 ## Architecture writing (FIRM)
@@ -84,7 +84,7 @@ uses (a word, invariant, identity, …):
 ## Task ids and links
 
 First use of a short id includes the human name. Link only to stable
-documents. See the project's `agents/handbook.md`.
+documents. See the project's `agents/installed/handbook.md`.
 
 ## Hygiene
 
